@@ -1,0 +1,2 @@
+寒假目标：完成豆瓣电影数据分析项目。
+技术栈：Python, Pandas, Web Scraping, Visualization。
