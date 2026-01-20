@@ -1,2 +1,5 @@
-# my-first-project
-My first GitHub repository for practice.
+# 你好，我是[jy27]
+- 👋 重庆科技大学，数据科学与大数据技术专业，大三学生。
+- 🔭 目前正在学习Python数据分析和SQL。
+- 🌱 这个仓库将用来存放我的学习项目和作品。
+- 📫 如何联系我：3201773233@qq.com
